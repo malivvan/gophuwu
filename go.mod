@@ -1,4 +1,4 @@
-module git.sophuwu.com/gophuwu
+module github.com/malivvan/gophuwu
 
 go 1.24.4
 
